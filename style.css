@@ -1,3 +1,23 @@
+html {
+    display: flex;
+}
 body {
     color: rgb(21, 85, 182);
+    background-image: ("assets/bookstore-large.jpg" 1x) ;
+    min-height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.non-fiction {
+    display: flex;
+    flex-direction: row;
+
+}
+
+
+img {
+    height: 100px;
+    flex: auto;
 }
